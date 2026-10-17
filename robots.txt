@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-40f19e1866.batuwu.cn/sitemap.xml
